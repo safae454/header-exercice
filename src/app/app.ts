@@ -2,10 +2,11 @@ import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { Header } from './header/header';
 import { TaskList } from './task-list/task-list';
+import { ContactForm } from './contact-form/contact-form';
 
 @Component({
+  imports: [RouterOutlet, Header, TaskList, ContactForm],
   selector: 'app-root',
-  imports: [RouterOutlet, Header, TaskList],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })

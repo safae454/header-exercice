@@ -1,0 +1,16 @@
+<form>
+  <label>
+    Email
+    <input type="email" name="email" [(ngModel)]="email" />
+  </label>
+
+  <label>
+    Nom
+    <input type="text" name="nom" [(ngModel)]="nom" />
+  </label>
+
+  <button type="button" (click)="reset()">Réinitialiser</button>
+</form>
+
+<p>Email : {{ email() }}</p>
+<p>Nom : {{ nom() }}</p>
